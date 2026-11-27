@@ -254,4 +254,13 @@ footer{ padding: 30px 0; text-align:center; font-family: var(--mono); font-size:
   .dropdown{ position:static; opacity:1; visibility:visible; transform:none; box-shadow:none; border:none; display:none; margin-right: 12px; }
   .navitem.expanded .dropdown{ display:block; }
   .menu-btn{ display:flex; }
+  
+    .telemetry{
+        font-size:0.62rem;
+    }
+
+    .telemetry-track{
+        gap:22px;
+        animation:scrollTrack 35s linear infinite;
+    }
 }
